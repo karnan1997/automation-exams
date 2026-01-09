@@ -1,0 +1,21 @@
+Machine Test – Admin Module (Automation &Performance Testing)Craftyfy
+
+crafttyfy
+
+    src/test/java
+  there are  three packages and five classes
+    
+   base \ TestBase
+   
+   pages \Homepage\LoginPage\LogoutPage
+   
+   testcases\LoginTest
+     
+     
+     Install dependencies
+     For Maven projects: Dependencies are managed by 'pom.xml'
+      .selenium
+      .apachie poi
+      .TestNG
+      
+   
